@@ -1,0 +1,229 @@
+
+/* ========== GLOBAL STYLES ========== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #84fab0, #8fd3f4);
+  color: #1a1a1a;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+/* ========== HEADER ========== */
+
+header {
+  background: linear-gradient(135deg, #051749, #0640be);
+  color: #ffffff;
+  text-align: center;
+  padding: 70px 20px;
+  position: relative;
+  border-bottom: 3px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+header img.logo {
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  width: 80px;
+  border-radius: 14px;
+  background: #ffffff;
+  padding: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+header img.logo:hover {
+  transform: scale(1.05);
+}
+
+.tr-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  color: #ffffff;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* ========== STUDENT INFORMATION ========== */
+
+.student-info {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px 30px;
+  display: inline-block;
+  margin-top: 10px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.student-info h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.student-info p {
+  font-size: 1rem;
+  margin: 5px 0;
+  color: #f0f0f0;
+}
+
+.student-info .college-name {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #ffd700;
+}
+
+/* ========== MAIN CONTAINER ========== */
+
+main {
+  width: 100%;
+  max-width: 1100px;
+  margin: 60px auto;
+  padding: 0 20px;
+  flex: 1;
+}
+
+/* ========== DIARY SECTION ========== */
+
+section {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 32px;
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #512da8;
+  margin-bottom: 12px;
+}
+
+.section-description {
+  color: #444444;
+  font-size: 0.95rem;
+  margin-bottom: 28px;
+}
+
+/* ========== PDF GRID ========== */
+
+.pdf-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 18px;
+  list-style: none;
+}
+
+.pdf-grid li {
+  background: linear-gradient(145deg, #f4e8ff, #e3f2fd);
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 600;
+  border: 2px solid transparent;
+  box-shadow: 0 5px 10px rgba(100, 100, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.pdf-grid li a {
+  display: block;
+  width: 100%;
+  padding: 16px 12px;
+  text-decoration: none;
+  color: #2b2b2b;
+  font-size: 1rem;
+}
+
+.pdf-grid li:hover {
+  background: linear-gradient(145deg, #ffd6e8, #b3e5fc);
+  border-color: #80deea;
+  box-shadow: 0 8px 20px rgba(100, 100, 255, 0.2);
+  transform: scale(1.05);
+}
+
+/* ========== FOOTER ========== */
+
+footer {
+  text-align: center;
+  background: linear-gradient(135deg, #051749, #0640be);
+  padding: 30px 20px;
+  font-weight: 500;
+  color: #ffffff;
+  box-shadow: 0 -3px 20px rgba(0, 0, 0, 0.1);
+}
+
+.copyright-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  margin-right: 6px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+@media (max-width: 768px) {
+
+  header {
+    padding: 90px 15px 45px;
+  }
+
+  header img.logo {
+    width: 60px;
+    top: 15px;
+    left: 15px;
+  }
+
+  .tr-title {
+    font-size: 1.8rem;
+  }
+
+  .student-info {
+    padding: 18px;
+  }
+
+  .student-info h2 {
+    font-size: 1.2rem;
+  }
+
+  .student-info p {
+    font-size: 0.9rem;
+  }
+
+  main {
+    margin: 35px auto;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  .pdf-grid {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 12px;
+  }
+
+}
